@@ -1,5 +1,6 @@
-// Build on Apple Silicon with OpenSSL installed through Homebrew:
-// clang -std=c11 -O2 -Wall -Wextra -mmacosx-version-min=26.0 -arch arm64
+// Build a universal macOS binary (Intel + Apple Silicon) with OpenSSL:
+// clang -std=c11 -O2 -Wall -Wextra -mmacosx-version-min=14.0 -arch arm64
+// (repeat with -arch x86_64 and combine the two binaries with lipo)
 //   -I/opt/homebrew/opt/openssl@3/include nbt-enet.c
 //   /opt/homebrew/opt/openssl@3/lib/libcrypto.a
 //   -framework SystemConfiguration -framework CoreFoundation -o nbt-enet
